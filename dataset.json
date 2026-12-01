@@ -13,11 +13,7 @@
     "masterId": "tkA6jkRfZA8",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Meditação",
-    "collection": [
-      "collection Série Teste 1",
-      "collection Série Teste 2"
-    ]
+    "category": "Meditação"
   },
   {
     "videoId": "jBQG06BNH4U",
@@ -29,10 +25,7 @@
     "privacyStatus": "public",
     "masterId": "jBQG06BNH4U",
     "isMaster": true,
-    "masterType": "Original Master",
-    "collection": [
-      "collection Série Teste 1"
-    ]
+    "masterType": "Original Master"
   },
   {
     "videoId": "Wd6Ha54Hx-s",
@@ -44,10 +37,7 @@
     "privacyStatus": "public",
     "masterId": "Wd6Ha54Hx-s",
     "isMaster": true,
-    "masterType": "Original Master",
-    "collection": [
-      "collection Série Teste 1"
-    ]
+    "masterType": "Original Master"
   },
   {
     "videoId": "8pkYsvSqYZE",
@@ -62,10 +52,7 @@
     ],
     "masterId": "8pkYsvSqYZE",
     "isMaster": true,
-    "masterType": "Original Master",
-    "collection": [
-      "collection Série Teste 2"
-    ]
+    "masterType": "Original Master"
   },
   {
     "videoId": "EYeC98jy14k",
@@ -78,10 +65,7 @@
     "masterId": "EYeC98jy14k",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Análise",
-    "collection": [
-      "collection Série Teste 2"
-    ]
+    "category": "Análise"
   },
   {
     "videoId": "ZzfbcG_8ubA",
@@ -13830,7 +13814,8 @@
     "privacyStatus": "public",
     "masterId": "rR7mV778Y8E",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "8tXQujLw7v0",
@@ -13842,7 +13827,8 @@
     "privacyStatus": "public",
     "masterId": "rR7mV778Y8E",
     "isMaster": false,
-    "masterType": "Duplicate - Exact Copy (Criterion A)"
+    "masterType": "Duplicate - Exact Copy (Criterion A)",
+    "category": "Relato"
   },
   {
     "videoId": "NWZs3qozm10",
@@ -33226,6 +33212,78 @@
     "isLive": true,
     "privacyStatus": "public",
     "masterId": "vnKRWaX2Uos",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "pbJ6443YC5o",
+    "title": "CAMPANHA DE MEDITAÇÃO DE REALINHAMENTO ENERGÉTICO CÓSMICO 2026 ! - 02",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 1375,
+    "publishedAt": "2026-11-18T02:02:03Z",
+    "isLive": true,
+    "privacyStatus": "public",
+    "masterId": "pbJ6443YC5o",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "8H2cAlJ-UEU",
+    "title": "CAMPANHA DE MEDITAÇÃO DE REALINHAMENTO ENERGÉTICO CÓSMICO 2026 ! - 03",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 1116,
+    "publishedAt": "2026-11-20T01:54:25Z",
+    "isLive": true,
+    "privacyStatus": "public",
+    "masterId": "8H2cAlJ-UEU",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "wZU9CbpqYro",
+    "title": "MAUS TEMPOS ESPERA A HUMANIDADE ! PREPARE- SE ! - PARTE 01.",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 3718,
+    "publishedAt": "2026-11-20T22:18:30Z",
+    "isLive": false,
+    "privacyStatus": "public",
+    "masterId": "wZU9CbpqYro",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "UkupwPjA5vY",
+    "title": "MAUS TEMPOS ESPERA A HUMANIDADE ! PREPARE- SE ! - PARTE 02.",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 4515,
+    "publishedAt": "2026-11-24T00:00:01Z",
+    "isLive": true,
+    "privacyStatus": "public",
+    "masterId": "UkupwPjA5vY",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "vkkwVUHrn_w",
+    "title": "CAMPANHA DE MEDITAÇÃO DE REALINHAMENTO ENERGÉTICO CÓSMICO 2026 ! - 04",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 1120,
+    "publishedAt": "2026-11-25T01:56:35Z",
+    "isLive": true,
+    "privacyStatus": "public",
+    "masterId": "vkkwVUHrn_w",
+    "isMaster": true,
+    "masterType": "Original Master"
+  },
+  {
+    "videoId": "mW2EyuwIHpk",
+    "title": "DRÁCULA E OS VAMPIROS DA ETERNIDADE NA TERRA !",
+    "channelTitle": "MARCELO MARINS E OS FILHOS DAS ESTRELAS !",
+    "durationSeconds": 3885,
+    "publishedAt": "2026-11-30T23:14:02Z",
+    "isLive": true,
+    "privacyStatus": "public",
+    "masterId": "mW2EyuwIHpk",
     "isMaster": true,
     "masterType": "Original Master"
   }
