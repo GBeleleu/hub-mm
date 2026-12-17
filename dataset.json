@@ -1041,7 +1041,10 @@
     "privacyStatus": "public",
     "masterId": "cC8T1fvFN1o",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "u1Ip67Z_SwQ",
@@ -6417,7 +6420,10 @@
     "masterId": "NPFlgIf7Cvg",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "rwZVk9XgAQ8",
@@ -6430,7 +6436,10 @@
     "masterId": "rwZVk9XgAQ8",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "-dyHrOi5W5M",
@@ -6443,7 +6452,10 @@
     "masterId": "-dyHrOi5W5M",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "lODKPwyt8S4",
@@ -6480,7 +6492,10 @@
     "masterId": "MIZZvXtTqIA",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "XYS54pAA3mI",
@@ -6493,7 +6508,10 @@
     "masterId": "XYS54pAA3mI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "oBN9CySu9NQ",
@@ -6506,7 +6524,10 @@
     "masterId": "oBN9CySu9NQ",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "onvtla8K6h8",
@@ -6519,7 +6540,10 @@
     "masterId": "onvtla8K6h8",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
+    ]
   },
   {
     "videoId": "YplqF7jzXhQ",
@@ -6618,7 +6642,10 @@
     "masterId": "EDBICXsc344",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "07 Série: A NOVA TERRA"
+    ]
   },
   {
     "videoId": "UGvEPWubxpY",
@@ -6631,7 +6658,10 @@
     "masterId": "UGvEPWubxpY",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "07 Série: A NOVA TERRA"
+    ]
   },
   {
     "videoId": "0A41AFffYHI",
@@ -6644,7 +6674,10 @@
     "masterId": "0A41AFffYHI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "07 Série: A NOVA TERRA"
+    ]
   },
   {
     "videoId": "5gK9Dw4eOrU",
@@ -8355,7 +8388,10 @@
     "masterId": "m7hyeEhZagM",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "de4JFDXOyhY",
@@ -8368,7 +8404,10 @@
     "masterId": "m7hyeEhZagM",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "7UivcPl9Yes",
@@ -8405,7 +8444,10 @@
     "masterId": "rp_h_kjCwd0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "-_Fi91l_mlo",
@@ -8418,7 +8460,10 @@
     "masterId": "rp_h_kjCwd0",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "RlS4i2honX0",
@@ -8431,7 +8476,10 @@
     "masterId": "RlS4i2honX0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "pfSjDOJRtdI",
@@ -8444,7 +8492,10 @@
     "masterId": "RlS4i2honX0",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "IkSftksHQ24",
@@ -8457,7 +8508,10 @@
     "masterId": "IkSftksHQ24",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "R3irYqwefH0",
@@ -8470,7 +8524,10 @@
     "masterId": "IkSftksHQ24",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "wmJQU5sbgvA",
@@ -8507,7 +8564,10 @@
     "masterId": "_xOslYIvwNY",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "52AeGHpqpbo",
@@ -8520,7 +8580,10 @@
     "masterId": "_xOslYIvwNY",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "jL6m0pcd3nk",
@@ -8533,7 +8596,10 @@
     "masterId": "jL6m0pcd3nk",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "CwgpfYu3ICs",
@@ -8546,7 +8612,10 @@
     "masterId": "jL6m0pcd3nk",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "tC1O3R_UVgA",
@@ -8607,7 +8676,10 @@
     "masterId": "5EfmYETqFyQ",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "YIBMABY3OKg",
@@ -8620,7 +8692,10 @@
     "masterId": "5EfmYETqFyQ",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "NAOe3LOrrR0",
@@ -8633,7 +8708,10 @@
     "masterId": "NAOe3LOrrR0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "41n5Fno2G28",
@@ -8646,7 +8724,10 @@
     "masterId": "NAOe3LOrrR0",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "08 Série: PLANETA SAFIRA"
+    ]
   },
   {
     "videoId": "gZNIDnwZoAc",
@@ -19131,7 +19212,10 @@
     "masterId": "xjZG2_02yyM",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "5UVwlU-ndxE",
@@ -19144,7 +19228,10 @@
     "masterId": "xjZG2_02yyM",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "5VvKkYLiaJY",
@@ -19157,7 +19244,10 @@
     "masterId": "5VvKkYLiaJY",
     "isMaster": true,
     "masterType": "Original Master (Manually Forced)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "t-2BQWBkOFw",
@@ -19170,7 +19260,10 @@
     "masterId": "5VvKkYLiaJY",
     "isMaster": false,
     "masterType": "Duplicate (Manually Forced)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "5TO1-kROz74",
@@ -19183,7 +19276,10 @@
     "masterId": "5TO1-kROz74",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "D0ZEhf8IAUI",
@@ -19196,7 +19292,10 @@
     "masterId": "5TO1-kROz74",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "JtkX2iK335U",
@@ -19209,7 +19308,10 @@
     "masterId": "JtkX2iK335U",
     "isMaster": true,
     "masterType": "Original Master (Manually Forced)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "dEqP6Brqwe0",
@@ -19222,7 +19324,10 @@
     "masterId": "JtkX2iK335U",
     "isMaster": false,
     "masterType": "Duplicate (Manually Forced)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "14 Série: AS PLANTAS EXTENSÕES DAS ENTIDADES HOSTIS DA ESPIRITUALIDADE"
+    ]
   },
   {
     "videoId": "oZ8YUEpK0AY",
