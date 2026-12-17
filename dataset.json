@@ -259,9 +259,9 @@
     "playlist": [
       "ORION - A SÉRIE !"
     ],
-    "masterId": "jww4aqScaDU",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "7V87AazHwnk",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série",
     "collection": [
       "01 Série: ORION - O LAR DOS SOBERANOS PRIMORDIAIS"
@@ -410,9 +410,9 @@
     "playlist": [
       "ORION - A SÉRIE !"
     ],
-    "masterId": "jww4aqScaDU",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "c4rqQxwtHis",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série",
     "collection": [
       "01 Série: ORION - O LAR DOS SOBERANOS PRIMORDIAIS"
@@ -469,9 +469,9 @@
     "publishedAt": "2017-06-06T21:58:52Z",
     "isLive": false,
     "privacyStatus": "public",
-    "masterId": "fjLSRbvZufo",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)"
+    "masterId": "NmWhz4R7ZMM",
+    "isMaster": true,
+    "masterType": "Original Master"
   },
   {
     "videoId": "bnQ8fUTNMrE",
@@ -521,7 +521,7 @@
     "playlist": [
       "ORION - A SÉRIE !"
     ],
-    "masterId": "icZGEhYGsiY",
+    "masterId": "amegvuAm-d0",
     "isMaster": false,
     "masterType": "Duplicate (Manually Forced)",
     "category": "Série",
@@ -540,9 +540,9 @@
     "playlist": [
       "ORION - A SÉRIE !"
     ],
-    "masterId": "icZGEhYGsiY",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "zdO9_VsFdHs",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série",
     "collection": [
       "01 Série: ORION - O LAR DOS SOBERANOS PRIMORDIAIS"
@@ -1471,9 +1471,9 @@
     "publishedAt": "2017-09-23T20:04:38Z",
     "isLive": false,
     "privacyStatus": "public",
-    "masterId": "jww4aqScaDU",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "6KaqaOMWGMo",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série",
     "collection": [
       "01 Série: ORION - O LAR DOS SOBERANOS PRIMORDIAIS"
@@ -1487,9 +1487,9 @@
     "publishedAt": "2017-09-23T20:04:55Z",
     "isLive": false,
     "privacyStatus": "public",
-    "masterId": "icZGEhYGsiY",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "amegvuAm-d0",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série",
     "collection": [
       "01 Série: ORION - O LAR DOS SOBERANOS PRIMORDIAIS"
@@ -1560,9 +1560,9 @@
     "publishedAt": "2017-09-24T00:52:41Z",
     "isLive": false,
     "privacyStatus": "public",
-    "masterId": "fjLSRbvZufo",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)"
+    "masterId": "LvFiF--H6LE",
+    "isMaster": true,
+    "masterType": "Original Master"
   },
   {
     "videoId": "zp20qGo5H8E",
