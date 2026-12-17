@@ -1062,7 +1062,8 @@
     ],
     "masterId": "hEUx3MRUKag",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "FuiIZt1TFps",
@@ -1839,7 +1840,8 @@
     "privacyStatus": "public",
     "masterId": "xHoRTG2gJXc",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "jhrA67ayabU",
@@ -2867,7 +2869,8 @@
     "privacyStatus": "public",
     "masterId": "i0O0NObrULk",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "R-wjAlRv_Fk",
@@ -3026,7 +3029,8 @@
     "privacyStatus": "public",
     "masterId": "0CvKR3ClhUI",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "1tqAB0BlYm0",
@@ -3041,7 +3045,8 @@
     ],
     "masterId": "0CvKR3ClhUI",
     "isMaster": false,
-    "masterType": "Duplicate - Exact Copy (Criterion A)"
+    "masterType": "Duplicate - Exact Copy (Criterion A)",
+    "category": "Relato"
   },
   {
     "videoId": "1j5DtkBnlIg",
@@ -3065,7 +3070,8 @@
     "privacyStatus": "public",
     "masterId": "sMOgEs9BBfg",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "gV8tcqPRiHo",
@@ -3080,7 +3086,8 @@
     ],
     "masterId": "sMOgEs9BBfg",
     "isMaster": false,
-    "masterType": "Duplicate - Exact Copy (Criterion A)"
+    "masterType": "Duplicate - Exact Copy (Criterion A)",
+    "category": "Relato"
   },
   {
     "videoId": "C6xmkyGxek0",
@@ -3092,7 +3099,8 @@
     "privacyStatus": "public",
     "masterId": "C6xmkyGxek0",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "-rlcLFLT4lE",
@@ -3107,7 +3115,8 @@
     ],
     "masterId": "C6xmkyGxek0",
     "isMaster": false,
-    "masterType": "Duplicate - Exact Copy (Criterion A)"
+    "masterType": "Duplicate - Exact Copy (Criterion A)",
+    "category": "Relato"
   },
   {
     "videoId": "rFRDnOpIkTI",
@@ -3119,7 +3128,8 @@
     "privacyStatus": "public",
     "masterId": "rFRDnOpIkTI",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "_y7lYyBhLNk",
@@ -3134,7 +3144,8 @@
     ],
     "masterId": "rFRDnOpIkTI",
     "isMaster": false,
-    "masterType": "Duplicate - Exact Copy (Criterion A)"
+    "masterType": "Duplicate - Exact Copy (Criterion A)",
+    "category": "Relato"
   },
   {
     "videoId": "t0VM00pVcLw",
@@ -6081,7 +6092,8 @@
     "privacyStatus": "public",
     "masterId": "WWf-nOjWnWM",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "8C8-MYJnn7o",
@@ -6130,7 +6142,8 @@
     "privacyStatus": "public",
     "masterId": "J4oHJnBE4bc",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "w_GIN3nr4V4",
@@ -6380,7 +6393,8 @@
     "privacyStatus": "public",
     "masterId": "5Y7l8LCOcx0",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Relato"
   },
   {
     "videoId": "nKHF3RqFm_s",
