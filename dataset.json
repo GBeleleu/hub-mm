@@ -1041,10 +1041,7 @@
     "privacyStatus": "public",
     "masterId": "cC8T1fvFN1o",
     "isMaster": true,
-    "masterType": "Original Master",
-    "collection": [
-      "06 Série: KIRAS E OS CANÍDEOS DE SIRIUS"
-    ]
+    "masterType": "Original Master"
   },
   {
     "videoId": "u1Ip67Z_SwQ",
@@ -6393,8 +6390,7 @@
     "privacyStatus": "public",
     "masterId": "23H0VmNhJqI",
     "isMaster": true,
-    "masterType": "Original Master",
-    "category": "Série"
+    "masterType": "Original Master"
   },
   {
     "videoId": "QWZ8MOZedZg",
@@ -27934,9 +27930,9 @@
     "publishedAt": "2022-12-03T21:47:57Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "5UptBv7FT1E",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "WRbAndncxgA",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -27947,9 +27943,9 @@
     "publishedAt": "2022-12-04T22:35:43Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "nDHzWVa0lYc",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "fxzdUzf45L4",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -27960,9 +27956,9 @@
     "publishedAt": "2022-12-06T00:06:18Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "PZ8BS4OJuo4",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "dH3ot6xErcQ",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -27973,9 +27969,9 @@
     "publishedAt": "2022-12-06T22:04:12Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "gnKC_QCy2DE",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "RQt7DqK-AUc",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -28036,9 +28032,9 @@
     "publishedAt": "2022-12-27T00:19:12Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "yw4z6cNmW28",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "AHvIJsYWxYM",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -28136,9 +28132,9 @@
     "publishedAt": "2023-01-22T23:06:48Z",
     "isLive": true,
     "privacyStatus": "public",
-    "masterId": "gNNTB0R71TM",
-    "isMaster": false,
-    "masterType": "Duplicate (Manually Forced)",
+    "masterId": "XAqXrvnjckY",
+    "isMaster": true,
+    "masterType": "Original Master",
     "category": "Série"
   },
   {
@@ -29426,10 +29422,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "5UptBv7FT1E",
-    "isMaster": true,
-    "masterType": "Original Master (Manually Forced)",
-    "category": "Série"
+    "masterId": "WRbAndncxgA",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "O7vQ7D3Wdrs",
@@ -29454,10 +29453,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "nDHzWVa0lYc",
-    "isMaster": true,
-    "masterType": "Original Master (Manually Forced)",
-    "category": "Série"
+    "masterId": "fxzdUzf45L4",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "PZ8BS4OJuo4",
@@ -29470,10 +29472,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "PZ8BS4OJuo4",
-    "isMaster": true,
-    "masterType": "Original Master (Manually Forced)",
-    "category": "Série"
+    "masterId": "dH3ot6xErcQ",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "sOjCP0kc5sE",
@@ -29498,10 +29503,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "gnKC_QCy2DE",
-    "isMaster": true,
-    "masterType": "Original Master",
-    "category": "Série"
+    "masterId": "RQt7DqK-AUc",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "TB28j7SGHoU",
@@ -29529,7 +29537,10 @@
     "masterId": "VJIl5swflcU",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "yw4z6cNmW28",
@@ -29542,10 +29553,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "yw4z6cNmW28",
-    "isMaster": true,
-    "masterType": "Original Master",
-    "category": "Série"
+    "masterId": "AHvIJsYWxYM",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "sUoitSPe_Hw",
@@ -29582,10 +29596,13 @@
     "playlist": [
       "A VERDADEIRA TERRA E OS CONTINENTES OCULTOS !"
     ],
-    "masterId": "gNNTB0R71TM",
-    "isMaster": true,
-    "masterType": "Original Master",
-    "category": "Série"
+    "masterId": "XAqXrvnjckY",
+    "isMaster": false,
+    "masterType": "Duplicate (Manually Forced)",
+    "category": "Série",
+    "collection": [
+      "16 Série: A VERDADEIRA TERRA E OS CONTINENTES OCULTOS"
+    ]
   },
   {
     "videoId": "BYpXqsb8cTs",
