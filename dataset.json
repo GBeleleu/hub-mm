@@ -33616,10 +33616,7 @@
     "masterId": "zGJmN3AoBj0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Meditação",
-    "collection": [
-      "23 Série: TUDO SOBRE A TARTÁRIA E O DILÚVIO DE LAMA DE 1850 E A CONSCIÊNCIA CÓSMICA"
-    ]
+    "category": "Meditação"
   },
   {
     "videoId": "Q9MkDbHhIkQ",
@@ -33957,7 +33954,10 @@
     "masterId": "L6qwWN1oPjE",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "23 Série: TUDO SOBRE A TARTÁRIA E O DILÚVIO DE LAMA DE 1850 E A CONSCIÊNCIA CÓSMICA"
+    ]
   },
   {
     "videoId": "UNh9uM1Sur8",
