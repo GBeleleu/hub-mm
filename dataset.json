@@ -27919,8 +27919,7 @@
     "privacyStatus": "public",
     "masterId": "tYH2zNUCiEQ",
     "isMaster": true,
-    "masterType": "Original Master",
-    "category": "Série"
+    "masterType": "Original Master"
   },
   {
     "videoId": "WRbAndncxgA",
@@ -29877,7 +29876,10 @@
     "masterId": "4eNiJCGpx7M",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "L8CweqBSD-A",
@@ -29893,7 +29895,10 @@
     "masterId": "L8CweqBSD-A",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "PrhY3HH01h4",
@@ -29909,7 +29914,10 @@
     "masterId": "PrhY3HH01h4",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "KoBYLPXobQc",
@@ -29925,7 +29933,10 @@
     "masterId": "KoBYLPXobQc",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "0RBVUcHE6vI",
@@ -29941,7 +29952,10 @@
     "masterId": "0RBVUcHE6vI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "GCu-ugitFOM",
@@ -29957,7 +29971,10 @@
     "masterId": "GCu-ugitFOM",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "0lpmXqVOlw0",
@@ -29982,7 +29999,10 @@
     "masterId": "9swOU8GmIkA",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "sGMHa3U26rs",
@@ -29995,7 +30015,10 @@
     "masterId": "sGMHa3U26rs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "18 Série: A DIMENSÃO INTERMEDIÁRIA"
+    ]
   },
   {
     "videoId": "lNUpDrhaoys",
@@ -30511,7 +30534,11 @@
     "privacyStatus": "public",
     "masterId": "vVEAfHFWZeY",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "KWhehsUDshk",
@@ -30536,7 +30563,10 @@
     "masterId": "M5xPWSyX-To",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "gBVaaLrE7Ds",
@@ -30549,7 +30579,10 @@
     "masterId": "gBVaaLrE7Ds",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "0DxFsQQHqeI",
@@ -30562,7 +30595,10 @@
     "masterId": "0DxFsQQHqeI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "yELzRFoVljo",
@@ -30575,7 +30611,10 @@
     "masterId": "yELzRFoVljo",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "kdpNEfwLVQw",
@@ -30587,7 +30626,11 @@
     "privacyStatus": "public",
     "masterId": "kdpNEfwLVQw",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "vTW4x-AnNEs",
@@ -30599,7 +30642,11 @@
     "privacyStatus": "public",
     "masterId": "vTW4x-AnNEs",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "HSQz4B2l8a0",
@@ -30612,7 +30659,10 @@
     "masterId": "HSQz4B2l8a0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "Ti2Y7rgAJ7Q",
@@ -30625,7 +30675,10 @@
     "masterId": "Ti2Y7rgAJ7Q",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "J_qzSndAj7Y",
@@ -30638,7 +30691,10 @@
     "masterId": "J_qzSndAj7Y",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "21N4d3qnzys",
@@ -30651,7 +30707,10 @@
     "masterId": "21N4d3qnzys",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "5P1NsQDzSO0",
@@ -30664,7 +30723,10 @@
     "masterId": "5P1NsQDzSO0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "qwxHaUI6WAg",
@@ -30677,7 +30739,10 @@
     "masterId": "qwxHaUI6WAg",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "19 Série: OS REGENERADORES PLEIADIANOS"
+    ]
   },
   {
     "videoId": "x7JKMOBXRho",
@@ -31040,7 +31105,10 @@
     "masterId": "Zox__4ph6Fo",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "-3cAi9euY2M",
@@ -31053,7 +31121,10 @@
     "masterId": "-3cAi9euY2M",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "ujPonuZbXEg",
@@ -31066,7 +31137,10 @@
     "masterId": "ujPonuZbXEg",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "Mk_utFhw-AA",
@@ -31091,7 +31165,10 @@
     "masterId": "LdpnttS2prM",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "g-Gd0izE4B8",
@@ -31104,7 +31181,10 @@
     "masterId": "g-Gd0izE4B8",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "Q0RePeopN4M",
@@ -31117,7 +31197,10 @@
     "masterId": "Q0RePeopN4M",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "iHTRd0dzmcU",
@@ -31130,7 +31213,10 @@
     "masterId": "iHTRd0dzmcU",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "20 Série: PROCEDIMENTO DE CURA ATRAVÉS DO CRISTAL LIQUIDO"
+    ]
   },
   {
     "videoId": "0BDRWvepPDA",
@@ -31383,7 +31469,10 @@
     "masterId": "ooFMEtCgtqE",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "zzdDizTYpac",
@@ -31396,7 +31485,10 @@
     "masterId": "zzdDizTYpac",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "fuwWoimTsXY",
@@ -31409,7 +31501,10 @@
     "masterId": "fuwWoimTsXY",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "FHCM1gujN-I",
@@ -31422,7 +31517,10 @@
     "masterId": "FHCM1gujN-I",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "t8ncULCoGD0",
@@ -31435,7 +31533,10 @@
     "masterId": "t8ncULCoGD0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "z9p6AzuDaA0",
@@ -31448,7 +31549,10 @@
     "masterId": "z9p6AzuDaA0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "Es5uQQif7JQ",
@@ -31461,7 +31565,10 @@
     "masterId": "Es5uQQif7JQ",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "0p5IjKfQJeg",
@@ -31474,7 +31581,10 @@
     "masterId": "0p5IjKfQJeg",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "21 Série: OS FILHOS DAS ESTRELAS - A ORIGEM"
+    ]
   },
   {
     "videoId": "CsID0xT5ysk",
@@ -31758,7 +31868,10 @@
     "masterId": "ARIkdmEGehg",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "ph9T3e1DvAY",
@@ -31786,7 +31899,10 @@
     "masterId": "l9Cc1ctoQ3E",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "ClHzoOFZTwQ",
@@ -31802,7 +31918,10 @@
     "masterId": "ClHzoOFZTwQ",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "n-PpP6gFxbU",
@@ -31818,7 +31937,10 @@
     "masterId": "n-PpP6gFxbU",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "RwZy063kXVA",
@@ -31834,7 +31956,10 @@
     "masterId": "RwZy063kXVA",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "6Ck2ID9-HOs",
@@ -31850,7 +31975,10 @@
     "masterId": "6Ck2ID9-HOs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "IzwJ7lZziYQ",
@@ -31890,7 +32018,10 @@
     "masterId": "5E0Ae3SJdAs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "j6eJO_2YMsY",
@@ -31906,7 +32037,10 @@
     "masterId": "j6eJO_2YMsY",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "QSONnDSxP3k",
@@ -31922,7 +32056,10 @@
     "masterId": "QSONnDSxP3k",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "u5vgI2ulkxs",
@@ -31938,7 +32075,10 @@
     "masterId": "u5vgI2ulkxs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "c1we5wYrwt0",
@@ -31954,7 +32094,10 @@
     "masterId": "c1we5wYrwt0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "VtoFsKzahh4",
@@ -31982,7 +32125,10 @@
     "masterId": "tO7lFE7-N7Q",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "8ClSoY2vd8A",
@@ -32058,7 +32204,10 @@
     "masterId": "ARIkdmEGehg",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "UflnST3W834",
@@ -32071,7 +32220,10 @@
     "masterId": "ARIkdmEGehg",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "yW1XJ-iqst0",
@@ -32120,7 +32272,10 @@
     "masterId": "l9Cc1ctoQ3E",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "lZFSIhLFzJ0",
@@ -32133,7 +32288,10 @@
     "masterId": "l9Cc1ctoQ3E",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "CGMhh0T8WH0",
@@ -32170,7 +32328,10 @@
     "masterId": "ClHzoOFZTwQ",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "opCUeNZImWM",
@@ -32183,7 +32344,10 @@
     "masterId": "ClHzoOFZTwQ",
     "isMaster": false,
     "masterType": "Duplicate - Exact Copy (Criterion A)",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "xoUxrChLQMY",
@@ -32704,7 +32868,10 @@
     "masterId": "NOj6A5zjB4o",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "5lLMWIjpJYA",
@@ -32720,7 +32887,10 @@
     "masterId": "5lLMWIjpJYA",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "KdkCDZjyolI",
@@ -32736,7 +32906,10 @@
     "masterId": "KdkCDZjyolI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "22 Série: O FIRMAMENTO CÓSMICO E O GRANDE OCEANO DE ÁGUAS ETERNAS"
+    ]
   },
   {
     "videoId": "bVGq0HUSyBA",
@@ -33531,7 +33704,10 @@
     "masterId": "Llb-ifJ9zZo",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "24 Série: HÁBITOS QUE FAZEM AS TREVAS E SERES INVISÍVEIS TOMAREM POSSE DA SUA VIDA"
+    ]
   },
   {
     "videoId": "_TO7OV6APvk",
@@ -33556,7 +33732,10 @@
     "masterId": "lC6_G3ijjtk",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "24 Série: HÁBITOS QUE FAZEM AS TREVAS E SERES INVISÍVEIS TOMAREM POSSE DA SUA VIDA"
+    ]
   },
   {
     "videoId": "P3drmSXW3OQ",
@@ -33569,7 +33748,10 @@
     "masterId": "P3drmSXW3OQ",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "24 Série: HÁBITOS QUE FAZEM AS TREVAS E SERES INVISÍVEIS TOMAREM POSSE DA SUA VIDA"
+    ]
   },
   {
     "videoId": "SqipHj9vaS4",
@@ -33594,7 +33776,10 @@
     "masterId": "_vZqS9Z8sYs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "24 Série: HÁBITOS QUE FAZEM AS TREVAS E SERES INVISÍVEIS TOMAREM POSSE DA SUA VIDA"
+    ]
   },
   {
     "videoId": "nHMosUNpImQ",
@@ -33695,7 +33880,10 @@
     "masterId": "qCDKfNEeTrI",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "24 Série: HÁBITOS QUE FAZEM AS TREVAS E SERES INVISÍVEIS TOMAREM POSSE DA SUA VIDA"
+    ]
   },
   {
     "videoId": "FoUBXSYLelM",
@@ -33720,7 +33908,10 @@
     "masterId": "jqHKR_c1o6s",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "z3hYrJ-GsXU",
@@ -33733,7 +33924,10 @@
     "masterId": "z3hYrJ-GsXU",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "bir1Be2wr50",
@@ -33758,7 +33952,10 @@
     "masterId": "ZFQLMuTUqP0",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "5LcPQVOWvmc",
@@ -33771,7 +33968,10 @@
     "masterId": "5LcPQVOWvmc",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "VlbEGiK4K0o",
@@ -33784,7 +33984,10 @@
     "masterId": "VlbEGiK4K0o",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "ux4EuD0YWMY",
@@ -33797,7 +34000,10 @@
     "masterId": "ux4EuD0YWMY",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "CQ6Lu30eRzk",
@@ -33810,7 +34016,10 @@
     "masterId": "CQ6Lu30eRzk",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "RzO_r-0gPYs",
@@ -33823,7 +34032,10 @@
     "masterId": "RzO_r-0gPYs",
     "isMaster": true,
     "masterType": "Original Master",
-    "category": "Série"
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "SFDv-w1bdr0",
@@ -33835,7 +34047,11 @@
     "privacyStatus": "public",
     "masterId": "SFDv-w1bdr0",
     "isMaster": true,
-    "masterType": "Original Master"
+    "masterType": "Original Master",
+    "category": "Série",
+    "collection": [
+      "25 Série: O DIA EM QUE A DIMENSÃO 3D FOI DESTRUÍDA E FOMOS COLOCADOS NA 3DB"
+    ]
   },
   {
     "videoId": "VV-hH3oDDfg",
